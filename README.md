@@ -2,6 +2,8 @@
 
 A comprehensive Customer Relationship Management system built with modern technologies for managing customers, leads, deals, employees, and business operations.
 
+> **Fork notice:** This is a personal fork of [prosk67/too-good-crm](https://github.com/prosk67/too-good-crm). The application, documentation, and original development history belong to the upstream project and its contributors. Use the upstream repository when checking the latest canonical version.
+
 ## 🎯 Project Overview
 
 Too Good CRM is a full-stack CRM application with:
