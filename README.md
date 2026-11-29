@@ -1,4 +1,4 @@
-# Too Good CRM
+# LeadGrid
 
 One CRM, three experiences: a React web workspace, a native Android app, and a Django REST API for vendors, employees, and clients.
 
